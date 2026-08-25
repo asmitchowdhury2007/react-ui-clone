@@ -9,7 +9,7 @@ const Card = (props) => {
       <div className='px-3 h-full w-full absolute top-0 left-0 flex flex-col justify-between overflow-hidden'>
         <h2 className='rounded-full bg-white h-7 w-7 px-5 py-5 flex justify-center items-center text-2xl font-medium mt-1'>{props.count}</h2>
         <div>
-            <p className='text-sm mb-2'>{props.users.about}</p>
+            <p className='text-sm mb-2 text-white'>{props.users.about}</p>
             <div className='mb-5  flex justify-between '>
                 <button className='rounded-full bg-blue-400  font-normal px-2 py-1'>{props.users.tag}</button>
                 <button className='rounded-full bg-blue-400  font-normal px-2 py-1'><RiArrowRightLine /></button>
